@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10172c"><title>For Knight Warrior ✦</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{--night:#0d1428;--silver:#d9e0f2;--muted:#aab5d0;--lav:#b9a9e8;--gold:#d8c28d;--ink:#27314b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#edf0fa;font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 8%,#4d5f8a55,transparent 33%),radial-gradient(ellipse at 90% 40%,#8a668b33,transparent 30%),linear-gradient(145deg,#0b1224,#172342 52%,#10172c);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:radial-gradient(1px 1px at 12% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 76% 12%,#fff 99%,transparent),radial-gradient(1px 1px at 43% 63%,#fff 99%,transparent),radial-gradient(2px 2px at 88% 77%,#fff 99%,transparent);background-size:310px 270px}
+.shell{width:min(100% - 32px,1050px);margin:auto;position:relative}nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:22px 0}
+nav a{text-decoration:none;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#dce3f5;border:1px solid #aebce044;background:#ffffff09;border-radius:30px;padding:9px 15px}
+.hero{min-height:650px;display:grid;place-items:center;text-align:center;padding:54px 18px 78px;position:relative}
+.hero:before{content:"";position:absolute;width:min(76vw,540px);height:min(76vw,540px);border:1px solid #c8d1eb26;border-radius:50%;box-shadow:0 0 0 22px #c8d1eb08,0 0 0 54px #c8d1eb05}
+.hero-content{max-width:760px;z-index:1}.eyebrow,.kicker{font-size:10px;letter-spacing:.27em;text-transform:uppercase;color:var(--gold)}
+.crest{width:112px;height:132px;margin:26px auto 22px;display:grid;place-items:center;position:relative;filter:drop-shadow(0 15px 28px #050914aa)}
+.crest:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f0e5c9,#9daed0 42%,#7b70a7 72%,#e6d5d6);clip-path:polygon(50% 0,94% 14%,88% 68%,50% 100%,12% 68%,6% 14%)}
+.crest:after{content:"";position:absolute;inset:7px;background:linear-gradient(150deg,#182541,#27375c);clip-path:polygon(50% 0,94% 14%,88% 68%,50% 100%,12% 68%,6% 14%)}
+.crest span{z-index:1;font-size:46px;color:#e6d9b5}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif}h1{font-size:clamp(54px,9vw,92px);line-height:.88;margin:0;color:#f0edf8;font-weight:500;letter-spacing:-.035em}h1 em{font-style:normal;color:#c7b9ed}
+.hero p{max-width:570px;margin:25px auto 0;color:#c0c9df;line-height:1.85;font-size:15px}.scroll{margin-top:42px;display:inline-block;color:#d6c99f;text-decoration:none;font-size:11px;letter-spacing:.2em;text-transform:uppercase}.scroll:after{content:" ↓";font-size:16px}
+section{padding:76px 0;scroll-margin-top:30px}.section-head{text-align:center;max-width:660px;margin:0 auto 34px}
+h2{font-size:clamp(38px,6vw,58px);font-weight:500;line-height:1.02;margin:12px 0;color:#f0edf8}.section-head p{color:#b7c1d9;line-height:1.8;font-size:14px}
+.card{border:1px solid #c7d1ec30;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 20px 60px #050a1870;border-radius:24px}
+.letter{max-width:790px;margin:auto;padding:clamp(24px,5vw,52px);background:linear-gradient(145deg,#f3edf3,#dfe3f1 55%,#e9dfe9);color:var(--ink);border:1px solid #fff8;box-shadow:0 24px 70px #05091499;position:relative}
+.letter:before{content:"✦";position:absolute;right:25px;top:18px;color:#a08abf;font-size:24px}.salute{font-family:'Cormorant Garamond',serif;font-size:29px;color:#5a5277}
+.letter p{font-size:14px;line-height:1.95;margin:14px 0;color:#3d4861}.sign{text-align:right;font-family:'Cormorant Garamond',serif;font-size:25px;color:#5a5277;margin-top:24px}
+.reminders{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px;margin:auto}
+.reminder{border-radius:20px;overflow:hidden;border:1px solid #c7d1ec35;background:#ffffff09}
+.reminder button{width:100%;height:100%;min-height:200px;text-align:left;background:transparent;border:0;color:inherit;padding:24px;cursor:pointer}
+.tag{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}.reminder h3{font-size:27px;font-weight:500;margin:12px 0}.reveal{display:none;color:#d3d9eb;font-size:13px;line-height:1.8}.reminder.open{background:linear-gradient(145deg,#3a4266,#493c5b)}.reminder.open .reveal{display:block}.reminder.open .hint{display:none}.hint{font-size:11px;color:#aeb9d2}
+.callout{max-width:800px;margin:auto;text-align:center;padding:42px 26px;background:linear-gradient(135deg,#28385b,#3d4265 55%,#5a4562);border:1px solid #d8c8e955;border-radius:26px;box-shadow:0 20px 55px #05091477}
+.big{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,5vw,46px);line-height:1.15;color:#f4edf8}.callout p{color:#d1d5e8;line-height:1.8;font-size:14px;max-width:570px;margin:15px auto 0}
+.final{padding:82px 0 100px;text-align:center}.star{font-size:34px;color:var(--gold)}.final h2{max-width:700px;margin:16px auto}.final p{max-width:620px;margin:auto;color:#c1cbe0;line-height:1.9;font-size:14px}
+footer{text-align:center;padding:22px;color:#8f9ab7;font-size:11px;letter-spacing:.08em;border-top:1px solid #c7d1ec20}
+@media(max-width:720px){.hero{min-height:570px}.reminders{grid-template-columns:1fr}.shell{width:min(100% - 26px,1050px)}nav{gap:7px}nav a{font-size:10px;padding:8px 11px}section{padding:58px 0}}
+</style></head><body><div class="shell">
+<nav><a href="#letter">A little note</a><a href="#reminders">For tough days</a><a href="#exams">Exams & beyond</a><a href="#wish">Christmas wish</a><a href="#well">Wishing well</a></nav>
+<header class="hero"><div class="hero-content"><div class="eyebrow">A little something, made just for you</div><div class="crest"><span>♘</span></div><h1>For Knight<br><em>Warrior</em></h1><p>A small Christmas corner to remind you how appreciated you are, how capable you are, and how many good things are still waiting ahead.</p><a class="scroll" href="#letter">Step inside</a></div></header>
+<section id="letter"><div class="section-head"><div class="kicker">01 · A note from Reinhard</div><h2>Something I wanted you to know</h2><p>Not a grand speech. Just a few honest words for a genuinely lovely person.</p></div>
+<div class="letter card"><div class="salute">Merry Christmas, Knighttt! ♡</div>
+<p>I know we haven't really talked that much for very long, but I'm genuinely glad we became friends. You're such a kind person, and honestly, you have one of the cutest and sweetest voices I've heard haha. It's one of those little things that makes talking to you feel nice.</p>
+<p>First of all, all the very best for your exams! Give them your best shot, believe in yourself and don't let the pressure get to you too much. I hope all your hard work pays off and you get results that make you proud.</p>
+<p>And whatever life has been throwing your way lately, I really hope things start getting lighter and better. Don't lose hope or give up on yourself, okay? You're stronger than you probably give yourself credit for. Not every phase lasts forever, and brighter days do find their way to us.</p>
+<p>Also, remember that you don't have to figure everything out all by yourself. You've got friends who genuinely wish the best for you and will be there whenever you need them. I'm one of them too, Knighttt. So don't hesitate to reach out, whether you need someone to listen, a little distraction, or just some company.</p>
+<p>Keep that sweet smile, take care of yourself and keep moving forward. I hope the coming year brings you happiness, peace, success and everything you've been quietly wishing for.</p><div class="sign">— Reinhard ✦</div></div></section>
+<section id="reminders"><div class="section-head"><div class="kicker">02 · Keep these close</div><h2>For whenever you need a reminder</h2><p>Tap each little note. You can come back to them whenever you need.</p></div>
+<div class="reminders">
+<div class="reminder"><button onclick="this.parentElement.classList.toggle('open')"><div class="tag">Open when things feel heavy</div><h3>You don't have to solve it all today.</h3><div class="hint">Tap to open ✦</div><div class="reveal">Take things one step at a time. A difficult day doesn't mean a difficult life. Give yourself the same patience you'd give someone you care about.</div></button></div>
+<div class="reminder"><button onclick="this.parentElement.classList.toggle('open')"><div class="tag">Open when you doubt yourself</div><h3>Look how far you've come.</h3><div class="hint">Tap to open ✦</div><div class="reveal">You've made it through days you once thought would be too much. You're capable, you're learning, and you have more strength in you than you realise.</div></button></div>
+<div class="reminder"><button onclick="this.parentElement.classList.toggle('open')"><div class="tag">Open when you feel alone</div><h3>Your people are here.</h3><div class="hint">Tap to open ✦</div><div class="reveal">You have friends who care about you and want to see you doing well. I'm included in that. You can always reach out — no explanation or perfect words required.</div></button></div>
+</div></section>
+<section id="exams"><div class="section-head"><div class="kicker">03 · A little luck for the road</div><h2>You've got this, Knight.</h2><p>For your exams, your plans, and all the things you're working through.</p></div>
+<div class="callout"><div class="big">Do your best.<br>Trust your effort.<br>Keep going.</div><p>Don't let one paper, one result, or one rough patch make you forget your worth. Take breaks, breathe, and give yourself credit for trying. I'm rooting for you in all of it.</p></div></section>
+<section id="wish"><div class="section-head"><div class="kicker">04 · A Christmas wish</div><h2>May the next chapter be kinder</h2><p>A little wish for the girl behind the Knight Warrior name.</p></div>
+<div class="callout"><div class="big">May you find reasons<br>to smile a little more.</div><p>May your exams go well, may the things weighing on your heart become easier, and may you never forget that you deserve good days, gentle people and happiness that stays.</p><p style="margin-top:24px;color:#f1dfb7">Merry Christmas, Knight Warrior. Stay strong, stay kind, and never give up on yourself. ♡</p></div></section>
+
+<section id="well">
+<div class="section-head"><div class="kicker">05 · Make a little wish</div><h2>A wishing well for Knight</h2><p>Leave a wish here for the year ahead. Keep it close, and let yourself believe good things are coming.</p></div>
+<div class="callout" style="max-width:760px">
+<div class="big">Close your eyes.<br>Make a wish. ✦</div>
+<p>It can be something big, something small, or simply a hope for happier days.</p>
+<textarea id="wishText" aria-label="Your wish" placeholder="Write your wish here..." style="display:block;width:100%;max-width:520px;min-height:105px;margin:24px auto 16px;padding:16px;border-radius:16px;border:1px solid #d8c8e9;background:#f1edf5;color:#27314b;font:14px 'DM Sans',sans-serif;resize:vertical;outline:none"></textarea>
+<button class="btn" type="button" onclick="blessWish()">Make my wish ✨</button>
+<div id="blessing" aria-live="polite" style="display:none;margin:26px auto 0;max-width:570px;padding:22px 18px;border:1px solid #e2d2a8;border-radius:18px;background:linear-gradient(135deg,#f1e5c8,#ded7eb);color:#27314b">
+<div style="font-size:25px;color:#826b9c">✦ ♘ ✦</div>
+<div style="font-family:'Cormorant Garamond',serif;font-size:clamp(25px,4vw,36px);line-height:1.15;margin:10px 0">You have been blessed by Reinhard.</div>
+<div style="font-size:15px;line-height:1.7">Your wish shall come true now. ♡</div>
+</div>
+<p style="font-size:11px;color:#c6cde0;margin-top:18px">Your wish stays right here in this page; it isn't sent or stored.</p>
+</div>
+</section>
+
+<div class="final"><div class="star">✦ ♘ ✦</div><div class="kicker">A final little reminder</div><h2>You are stronger than this moment, Knight.</h2><p>Whatever comes next, take it one day at a time. Your friends are cheering for you — and Reinhard is definitely one of them.</p></div>
+<footer>MADE WITH WARM WISHES · FROM REINHARD TO KNIGHT WARRIOR</footer></div>
+<script>
+function blessWish(){
+  const wish = document.getElementById('wishText');
+  const blessing = document.getElementById('blessing');
+  blessing.style.display = 'block';
+  blessing.scrollIntoView({behavior:'smooth',block:'center'});
+}
+</script>
+
+</body></html>
